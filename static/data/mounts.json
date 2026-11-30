@@ -253,6 +253,94 @@
           }
         ],
         "name": "Vendor"
+      },
+      {
+        "items": [
+          {
+            "ID": 3000,
+            "icon": "inv_bookmountdrust",
+            "itemId": 275255,
+            "name": "Shadowbound Storybook",
+            "spellid": 1296315
+          },
+          {
+            "ID": 3135,
+            "icon": "8519836",
+            "itemId": 282272,
+            "name": "Autumn Dream Jumper",
+            "spellid": 1313284
+          },
+          {
+            "ID": 3134,
+            "icon": "inv_deathwargmountstone",
+            "itemId": 282271,
+            "name": "Stone-Carved Crusher",
+            "spellid": 1313280
+          },
+          {
+            "ID": 3136,
+            "icon": "inv_fox2_black",
+            "itemId": 282278,
+            "name": "Shadowpaw Wood Watcher",
+            "spellid": 1313363
+          },
+          {
+            "ID": 2481,
+            "icon": "inv_darkmoonhorsemount_black",
+            "itemId": 235554,
+            "name": "Lost Mare of the Maddening Faire",
+            "spellid": 1217340
+          },
+          {
+            "ID": 2494,
+            "icon": "inv_butterflymount_purple",
+            "itemId": 235659,
+            "name": "Night Court Courier",
+            "spellid": 1218014
+          },
+          {
+            "ID": 2521,
+            "icon": "inv_hedgehogmount_pink",
+            "itemId": 238900,
+            "name": "Enchanted Woodland Wanderer",
+            "spellid": 1226531
+          },
+          {
+            "ID": 2927,
+            "icon": "inv_gilneashorsemount",
+            "itemId": 268362,
+            "name": "Ambermill Traveler's Rouncey",
+            "spellid": 1282274
+          },
+          {
+            "ID": 2581,
+            "icon": "inv_forsakenhorsemount_yellow",
+            "itemId": 243597,
+            "name": "Faith-Cursed Courser",
+            "spellid": 1235820
+          },
+          {
+            "ID": 2187,
+            "icon": "inv_oldgodfishmount_green",
+            "itemId": 223284,
+            "name": "The Watcher in the Waves",
+            "spellid": 448849
+          }
+        ],
+        "name": "Talebound"
+      },
+      {
+        "info": "This mount will be available through a different source in the future. \n\n Ending: January 26th 2027",
+        "items": [
+          {
+            "ID": 3175,
+            "icon": "8512877",
+            "itemId": 287513,
+            "name": "Markeet of the Infinite",
+            "spellid": 1323203
+          }
+        ],
+        "name": "Turbulent Timeways"
       }
     ]
   },
@@ -10238,7 +10326,7 @@
             "icon": "8512877",
             "itemId": 287513,
             "name": "Markeet of the Infinite",
-            "new": true,
+            "highlighted": true,
             "spellid": 1323203
           },
           {
@@ -10960,7 +11048,7 @@
             "ID": 2200,
             "icon": "inv_nightsaberhordemount_white",
             "itemId": 223460,
-            "name": "[PH] Nightsaber Horde Mount White",
+            "name": "Winterspring Frostsaber",
             "notObtainable": true,
             "notReleased": true,
             "spellid": 449133
@@ -10969,7 +11057,7 @@
             "ID": 2202,
             "icon": "inv_alliancewolfmount2_red",
             "itemId": 223470,
-            "name": "[PH] Alliance Wolf Mount",
+            "name": "Goldrinn Shrine Defender",
             "notObtainable": true,
             "notReleased": true,
             "spellid": 449141
@@ -11387,7 +11475,7 @@
             "icon": "inv_bookmountdrust",
             "itemId": 275255,
             "name": "Shadowbound Storybook",
-            "new": true,
+            "higlighted": true,
             "spellid": 1296315
           },
           {
@@ -11395,7 +11483,7 @@
             "icon": "8519836",
             "itemId": 282272,
             "name": "Autumn Dream Jumper",
-            "new": true,
+            "higlighted": true,
             "spellid": 1313284
           },
           {
@@ -11403,7 +11491,7 @@
             "icon": "inv_deathwargmountstone",
             "itemId": 282271,
             "name": "Stone-Carved Crusher",
-            "new": true,
+            "higlighted": true,
             "spellid": 1313280
           },
           {
@@ -11411,7 +11499,7 @@
             "icon": "inv_fox2_black",
             "itemId": 282278,
             "name": "Shadowpaw Wood Watcher",
-            "new": true,
+            "higlighted": true,
             "spellid": 1313363
           },
           {
@@ -11419,7 +11507,7 @@
             "icon": "inv_darkmoonhorsemount_black",
             "itemId": 235554,
             "name": "Lost Mare of the Maddening Faire",
-            "new": true,
+            "higlighted": true,
             "spellid": 1217340
           },
           {
@@ -11427,7 +11515,7 @@
             "icon": "inv_butterflymount_purple",
             "itemId": 235659,
             "name": "Night Court Courier",
-            "new": true,
+            "higlighted": true,
             "spellid": 1218014
           },
           {
@@ -11435,7 +11523,7 @@
             "icon": "inv_hedgehogmount_pink",
             "itemId": 238900,
             "name": "Enchanted Woodland Wanderer",
-            "new": true,
+            "higlighted": true,
             "spellid": 1226531
           },
           {
@@ -11443,7 +11531,7 @@
             "icon": "inv_gilneashorsemount",
             "itemId": 268362,
             "name": "Ambermill Traveler's Rouncey",
-            "new": true,
+            "higlighted": true,
             "spellid": 1282274
           },
           {
@@ -11451,7 +11539,7 @@
             "icon": "inv_forsakenhorsemount_yellow",
             "itemId": 243597,
             "name": "Faith-Cursed Courser",
-            "new": true,
+            "higlighted": true,
             "spellid": 1235820
           },
           {
@@ -11459,7 +11547,7 @@
             "icon": "inv_oldgodfishmount_green",
             "itemId": 223284,
             "name": "The Watcher in the Waves",
-            "new": true,
+            "higlighted": true,
             "spellid": 448849
           }
         ],
