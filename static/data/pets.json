@@ -243,18 +243,34 @@
     "name": "Limited Time",
     "subcats": [
       {
-        "info": "These pets are currently available on the Trading Post and may return in future rotations. \n\n Ending: November 30th",
+        "info": "These pets are currently available on the Trading Post and may return in future rotations. \n\n Ending: December 31st",
         "items": [
           {
-            "ID": 4630,
-            "creatureId": 230834,
-            "icon": "inv_babymurlocthrall",
-            "itemId": 229368,
-            "name": "Gill'el",
-            "spellid": 464808
+            "ID": 4900,
+            "creatureId": 251822,
+            "icon": "inv_sealpet_body_winter",
+            "itemId": 252200,
+            "name": "Bundled-Up Bob",
+            "spellid": 1254213
+          },
+          {
+            "ID": 4629,
+            "creatureId": 198987,
+            "icon": "inv_babymurlo3frost",
+            "itemId": 229366,
+            "name": "Brrrgl",
+            "spellid": 464798
+          },
+          {
+            "ID": 4899,
+            "creatureId": 251821,
+            "icon": "inv_sealpet_body_winter",
+            "itemId": 252199,
+            "name": "Festive Eve",
+            "spellid": 1254212
           }
         ],
-        "name": "Trading Post: November"
+        "name": "Trading Post: December"
       },
       {
         "info": "These pets are only available through purchasing physical merch on the Blizzard Gear Store for a limited time and will possibly not return again. \n\n End dates: \n Emerrrgl: Limited Supply",
@@ -269,6 +285,51 @@
           }
         ],
         "name": "Blizzard Gear Store"
+      },
+      {
+        "items": [
+          {
+            "ID": 5169,
+            "creatureId": 273981,
+            "icon": "inv_cape_special_arathor_d_01_black",
+            "itemId": 283378,
+            "name": "Inquisitor's Messenger",
+            "spellid": 1314175
+          },
+          {
+            "ID": 5168,
+            "creatureId": 273980,
+            "icon": "inv_arfuspet_brown",
+            "itemId": 283375,
+            "name": "Slayer's Faithful Tracker",
+            "spellid": 1314164
+          },
+          {
+            "ID": 5170,
+            "creatureId": 274233,
+            "icon": "inv_wickerbeastpet",
+            "itemId": 284094,
+            "name": "Hex-Cursed Manifestation",
+            "spellid": 1315041
+          },
+          {
+            "ID": 5171,
+            "creatureId": 274252,
+            "icon": "inv_babynaga2_red",
+            "itemId": 284103,
+            "name": "Zyg'ee",
+            "spellid": 1315373
+          },
+          {
+            "ID": 5114,
+            "creatureId": 268609,
+            "icon": "8014864",
+            "itemId": 277270,
+            "name": "Bewitching Familiar",
+            "spellid": 1301935
+          }
+        ],
+        "name": "Talebound"
       }
     ]
   },
@@ -12298,6 +12359,7 @@
             "icon": "inv_sealpet_body_winter",
             "itemId": 252200,
             "name": "Bundled-Up Bob",
+            "highlighted": true,
             "spellid": 1254213
           },
           {
@@ -12315,6 +12377,15 @@
             "itemId": 277282,
             "name": "Archmage's Familiar",
             "spellid": 1302008
+          },
+          {
+            "ID": 4899,
+            "creatureId": 251821,
+            "icon": "inv_sealpet_body_winter",
+            "itemId": 252199,
+            "name": "Festive Eve",
+            "highlighted": true,
+            "spellid": 1254212
           },
           {
             "ID": 3242,
@@ -12375,16 +12446,6 @@
             "notObtainable": true,
             "notReleased": true,
             "spellid": 1254201
-          },
-          {
-            "ID": 4899,
-            "creatureId": 251821,
-            "icon": "inv_sealpet_body_winter",
-            "itemId": 252199,
-            "name": "Festive Eve",
-            "notObtainable": true,
-            "notReleased": true,
-            "spellid": 1254212
           },
           {
             "ID": 4964,
@@ -12600,11 +12661,19 @@
           {
             "ID": 4630,
             "creatureId": 230834,
-            "highlighted": true,
             "icon": "inv_babymurlocthrall",
             "itemId": 229368,
             "name": "Gill'el",
             "spellid": 464808
+          },
+          {
+            "ID": 4629,
+            "creatureId": 198987,
+            "icon": "inv_babymurlo3frost",
+            "itemId": 229366,
+            "name": "Brrrgl",
+            "highlighted": true,
+            "spellid": 464798
           }
         ],
         "name": "Trading Post Re-Releases"
@@ -12681,7 +12750,7 @@
             "icon": "inv_cape_special_arathor_d_01_black",
             "itemId": 283378,
             "name": "Inquisitor's Messenger",
-            "new": true,
+            "highlighted": true,
             "spellid": 1314175
           },
           {
@@ -12690,7 +12759,7 @@
             "icon": "inv_arfuspet_brown",
             "itemId": 283375,
             "name": "Slayer's Faithful Tracker",
-            "new": true,
+            "highlighted": true,
             "spellid": 1314164
           },
           {
@@ -12699,7 +12768,7 @@
             "icon": "inv_wickerbeastpet",
             "itemId": 284094,
             "name": "Hex-Cursed Manifestation",
-            "new": true,
+            "highlighted": true,
             "spellid": 1315041
           },
           {
@@ -12708,7 +12777,7 @@
             "icon": "inv_babynaga2_red",
             "itemId": 284103,
             "name": "Zyg'ee",
-            "new": true,
+            "highlighted": true,
             "spellid": 1315373
           },
           {
@@ -12717,7 +12786,7 @@
             "icon": "8014864",
             "itemId": 277270,
             "name": "Bewitching Familiar",
-            "new": true,
+            "highlighted": true,
             "spellid": 1301935
           }
         ],
@@ -13993,15 +14062,6 @@
             "name": "Wind Rider Cub",
             "resale": true,
             "spellid": 69536
-          },
-          {
-            "ID": 4629,
-            "creatureId": 198987,
-            "icon": "inv_babymurlo3frost",
-            "itemId": 229366,
-            "name": "Brrrgl",
-            "resale": true,
-            "spellid": 464798
           },
           {
             "ID": 4791,

@@ -158,38 +158,24 @@
     "name": "Limited Time",
     "subcats": [
       {
-        "info": "These mounts are currently available on the Trading Post and may return in future rotations. \n\n Ending: November 30th",
+        "info": "These mounts are currently available on the Trading Post and may return in future rotations. \n\n Ending: December 31st",
         "items": [
           {
-            "ID": 2696,
-            "icon": "inv_turkeymount_black",
-            "itemId": 250926,
-            "name": "Highlands Gobbler",
-            "spellid": 1251680
+            "ID": 2645,
+            "icon": "inv_tuskarrmoosemount_blue",
+            "itemId": 248994,
+            "name": "Kalu'ak Crest-Horn",
+            "spellid": 1248309
           },
           {
-            "ID": 3142,
-            "icon": "8270409",
-            "itemId": 282649,
-            "name": "Hot Motocross Bunmover 4600",
-            "spellid": 1314169
-          },
-          {
-            "ID": 3141,
-            "icon": "8270410",
-            "itemId": 282648,
-            "name": "Hot Motocross Bunmover 4400",
-            "spellid": 1314168
-          },
-          {
-            "ID": 2698,
-            "icon": "inv_turkeymount_purple",
-            "itemId": 250928,
-            "name": "Aubergine Warturkey",
-            "spellid": 1251689
+            "ID": 2649,
+            "icon": "inv_tuskarrmoosemount_green",
+            "itemId": 250105,
+            "name": "Whaletested Crest-Horn",
+            "spellid": 1250285
           }
         ],
-        "name": "Trading Post: November"
+        "name": "Trading Post: December"
       },
       {
         "info": "These mounts will be available through a different or more difficult source in the future. \n\n Ending: Midnight, Patch 12.2",
@@ -10856,7 +10842,6 @@
           },
           {
             "ID": 2696,
-            "highlighted": true,
             "icon": "inv_turkeymount_black",
             "itemId": 250926,
             "name": "Highlands Gobbler",
@@ -10874,6 +10859,7 @@
             "icon": "inv_tuskarrmoosemount_blue",
             "itemId": 248994,
             "name": "Kalu'ak Crest-Horn",
+            "highlighted": true,
             "spellid": 1248309
           },
           {
@@ -11004,7 +10990,6 @@
           },
           {
             "ID": 3142,
-            "highlighted": true,
             "icon": "8270409",
             "itemId": 282649,
             "name": "Hot Motocross Bunmover 4600",
@@ -11012,7 +10997,6 @@
           },
           {
             "ID": 3141,
-            "highlighted": true,
             "icon": "8270410",
             "itemId": 282648,
             "name": "Hot Motocross Bunmover 4400",
@@ -11020,11 +11004,18 @@
           },
           {
             "ID": 2698,
-            "highlighted": true,
             "icon": "inv_turkeymount_purple",
             "itemId": 250928,
             "name": "Aubergine Warturkey",
             "spellid": 1251689
+          },
+          {
+            "ID": 2649,
+            "icon": "inv_tuskarrmoosemount_green",
+            "itemId": 250105,
+            "name": "Whaletested Crest-Horn",
+            "highlighted": true,
+            "spellid": 1250285
           },
           {
             "ID": 799,
@@ -11178,15 +11169,6 @@
             "notObtainable": true,
             "notReleased": true,
             "spellid": 1245361
-          },
-          {
-            "ID": 2649,
-            "icon": "inv_tuskarrmoosemount_green",
-            "itemId": 250105,
-            "name": "Whaletested Crest-Horn",
-            "notObtainable": true,
-            "notReleased": true,
-            "spellid": 1250285
           },
           {
             "ID": 2650,
