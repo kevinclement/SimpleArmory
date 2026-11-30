@@ -117,6 +117,7 @@ IGNORE_TITLE_ID = [
     647,  # Ba' Temporary Contract Title https://www.wowhead.com/spell=1249465/deal-cartel-ba
     648,  # Zo' Temporary Contract Title https://www.wowhead.com/spell=1249463/deal-cartel-zo
     649,  # Om' Temporary Contract Title https://www.wowhead.com/spell=1249468/deal-cartel-om
+    749,  # Darkspear Dasher Temporary Event Title https://www.wowhead.com/title=1207
 
 ]
 

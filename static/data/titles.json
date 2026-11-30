@@ -413,19 +413,6 @@
           }
         ],
         "name": "Ritual Sites"
-      },
-      {
-        "info": "This title is time limited and will not be available again. \n\n Ending: Midnight, Patch 12.1.7",
-        "items": [
-          {
-            "icon": "trade_archaeology_aqir_artifactfragment",
-            "id": 63659,
-            "name": "Bane of the Swarm",
-            "titleId": 793,
-            "type": "achievement"
-          }
-        ],
-        "name": "Aqir Invasions"
       }
     ]
   },
@@ -518,12 +505,12 @@
             "type": "achievement"
           },
           {
-            "highlighted": true,
             "icon": "trade_archaeology_aqir_artifactfragment",
             "id": 63659,
             "name": "Bane of the Swarm",
             "titleId": 793,
-            "type": "achievement"
+            "type": "achievement",
+            "notObtainable": true
           }
         ],
         "name": "Achievement"
@@ -3693,13 +3680,6 @@
             "name": "Honorary Preservationist",
             "titleId": 519,
             "type": "achievement"
-          },
-          {
-            "icon": "inv_misc_questionmark",
-            "id": 1207,
-            "name": "Darkspear Dasher",
-            "titleId": 749,
-            "type": "title"
           }
         ],
         "name": "Achievements"
