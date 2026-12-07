@@ -413,6 +413,39 @@
           }
         ],
         "name": "Ritual Sites"
+      },
+      {
+        "items": [
+          {
+            "icon": "inv_enchanting_815_drustrod",
+            "id": 63809,
+            "name": "Of the Crooked Path",
+            "titleId": 811,
+            "type": "achievement"
+          },
+          {
+            "icon": "inv_helm_armor_witchhunter_c_01",
+            "id": 63805,
+            "name": "Monster Hunter",
+            "titleId": 812,
+            "type": "achievement"
+          },
+          {
+            "icon": "inv_bookmountdrust",
+            "id": 64139,
+            "name": "Listener",
+            "titleId": 813,
+            "type": "achievement"
+          },
+          {
+            "icon": "inv_misc_arathorhandtorch01",
+            "id": 63813,
+            "name": "Of the Sacred Flame",
+            "titleId": 814,
+            "type": "achievement"
+          }
+        ],
+        "name": "Talebound"
       }
     ]
   },
@@ -4004,32 +4037,32 @@
           {
             "icon": "inv_enchanting_815_drustrod",
             "id": 63809,
+            "highlighted": true,
             "name": "Of the Crooked Path",
-            "new": true,
             "titleId": 811,
             "type": "achievement"
           },
           {
             "icon": "inv_helm_armor_witchhunter_c_01",
             "id": 63805,
+            "highlighted": true,
             "name": "Monster Hunter",
-            "new": true,
             "titleId": 812,
             "type": "achievement"
           },
           {
             "icon": "inv_bookmountdrust",
             "id": 64139,
+            "highlighted": true,
             "name": "Listener",
-            "new": true,
             "titleId": 813,
             "type": "achievement"
           },
           {
             "icon": "inv_misc_arathorhandtorch01",
             "id": 63813,
+            "highlighted": true,
             "name": "Of the Sacred Flame",
-            "new": true,
             "titleId": 814,
             "type": "achievement"
           }

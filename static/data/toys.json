@@ -172,6 +172,23 @@
           }
         ],
         "name": "Midnight: Season 2"
+      },
+      {
+        "items": [
+          {
+            "ID": 1790,
+            "icon": "inv_bookmountdrust",
+            "itemId": 288899,
+            "name": "Hexed Tiny Tome"
+          },
+          {
+            "ID": 1793,
+            "icon": "inv_10_alchemy_alchemystone_color3",
+            "itemId": 288912,
+            "name": "Wood-Cursed Hearthstone"
+          }
+        ],
+        "name": "Talebound"
       }
     ]
   },
@@ -7828,17 +7845,17 @@
         "items": [
           {
             "ID": 1790,
+            "highlighted": true,
             "icon": "inv_bookmountdrust",
             "itemId": 288899,
-            "name": "Hexed Tiny Tome",
-            "new": true
+            "name": "Hexed Tiny Tome"
           },
           {
             "ID": 1793,
+            "highlighted": true,
             "icon": "inv_10_alchemy_alchemystone_color3",
             "itemId": 288912,
-            "name": "Wood-Cursed Hearthstone",
-            "new": true
+            "name": "Wood-Cursed Hearthstone"
           }
         ],
         "name": "Talebound"
