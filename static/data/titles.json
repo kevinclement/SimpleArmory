@@ -448,6 +448,14 @@
             "name": "Venom's End",
             "titleId": 791,
             "type": "achievement"
+          },
+          {
+            "icon": "8593048",
+            "id": 64532,
+            "name": "Savior of the Worldcore",
+            "new": true,
+            "titleId": 819,
+            "type": "achievement"
           }
         ],
         "name": "Raids"
@@ -508,9 +516,9 @@
             "icon": "trade_archaeology_aqir_artifactfragment",
             "id": 63659,
             "name": "Bane of the Swarm",
+            "notObtainable": true,
             "titleId": 793,
-            "type": "achievement",
-            "notObtainable": true
+            "type": "achievement"
           }
         ],
         "name": "Achievement"
@@ -598,6 +606,14 @@
             "name": "Of the Labyrinth",
             "titleId": 803,
             "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1362,
+            "name": "High Examiner",
+            "new": true,
+            "titleId": 815,
+            "type": "title"
           }
         ],
         "name": "Delves"
@@ -611,6 +627,38 @@
             "name": "Servant of Astalor",
             "titleId": 792,
             "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1341,
+            "name": "Preytorian",
+            "new": true,
+            "titleId": 800,
+            "type": "title"
+          },
+          {
+            "icon": "ui_prey",
+            "id": 64623,
+            "name": "Anguish Incarnate",
+            "new": true,
+            "titleId": 863,
+            "type": "achievement"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1412,
+            "name": "Champion of Astalor",
+            "new": true,
+            "titleId": 861,
+            "type": "title"
+          },
+          {
+            "icon": "ui_prey",
+            "id": 64456,
+            "name": "The Anguished",
+            "new": true,
+            "titleId": 818,
+            "type": "achievement"
           }
         ],
         "name": "Prey"
@@ -697,6 +745,35 @@
           }
         ],
         "name": "Exploration"
+      },
+      {
+        "items": [
+          {
+            "icon": "trade_engineering",
+            "id": 64618,
+            "name": "The Radiant",
+            "new": true,
+            "titleId": 804,
+            "type": "achievement"
+          },
+          {
+            "icon": "trade_engineering",
+            "id": 64617,
+            "name": "Scream Queen",
+            "new": true,
+            "titleId": 816,
+            "type": "achievement"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1364,
+            "name": "Scream King",
+            "new": true,
+            "titleId": 817,
+            "type": "title"
+          }
+        ],
+        "name": "Radiant Screams"
       },
       {
         "items": [
@@ -4491,6 +4568,15 @@
             "name": "The Venomous Contender",
             "titleId": 795,
             "type": "achievement"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 974,
+            "name": "The Devouring",
+            "notObtainable": true,
+            "new": true,
+            "titleId": 660,
+            "type": "title"
           }
         ],
         "name": "Mythic Plus"
@@ -4592,6 +4678,15 @@
             "name": "The Venomous Hero",
             "notObtainable": true,
             "titleId": 662,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 975,
+            "name": "The Devouring Hero",
+            "notObtainable": true,
+            "new": true,
+            "titleId": 661,
             "type": "title"
           }
         ],
@@ -4803,6 +4898,15 @@
             "name": "Famed Slayer of Ula'tek",
             "notObtainable": true,
             "titleId": 790,
+            "type": "achievement"
+          },
+          {
+            "icon": "8593048",
+            "id": 64562,
+            "name": "Famed Slayer of Xal'atath",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 820,
             "type": "achievement"
           }
         ],
@@ -5251,6 +5355,15 @@
             "notObtainable": true,
             "titleId": 767,
             "type": "achievement"
+          },
+          {
+            "icon": "achievement_featsofstrength_gladiator_07",
+            "id": 64067,
+            "name": "Twilight Gladiator",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 810,
+            "type": "achievement"
           }
         ],
         "name": "Arena"
@@ -5344,6 +5457,15 @@
             "name": "Venomous Legend",
             "notObtainable": true,
             "titleId": 768,
+            "type": "achievement"
+          },
+          {
+            "icon": "achievement_featsofstrength_gladiator_07",
+            "id": 64066,
+            "name": "Twilight Legend",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 809,
             "type": "achievement"
           }
         ],
@@ -5449,6 +5571,24 @@
             "notObtainable": true,
             "side": "H",
             "titleId": 770,
+            "type": "achievement"
+          },
+          {
+            "icon": "achievement_featsofstrength_gladiator_07",
+            "id": 64064,
+            "name": "Twilight Marshal",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 807,
+            "type": "achievement"
+          },
+          {
+            "icon": "achievement_featsofstrength_gladiator_07",
+            "id": 64065,
+            "name": "Twilight Warlord",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 808,
             "type": "achievement"
           }
         ],
@@ -5620,22 +5760,378 @@
         "items": [
           {
             "icon": "inv_misc_questionmark",
-            "id": 974,
-            "name": "[PH]",
+            "id": 1368,
+            "name": "The Devouring Pestilence",
+            "new": true,
             "notObtainable": true,
-            "notReleased": true,
-            "titleId": 660,
+            "titleId": 821,
             "type": "title"
           },
           {
             "icon": "inv_misc_questionmark",
-            "id": 975,
-            "name": "[PH]",
+            "id": 1369,
+            "name": "The Devouring Revenant",
+            "new": true,
             "notObtainable": true,
-            "notReleased": true,
-            "titleId": 661,
+            "titleId": 822,
             "type": "title"
           },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1370,
+            "name": "The Devouring Dominator",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 823,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1371,
+            "name": "The Devouring Winter",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 824,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1373,
+            "name": "The Devouring Chaos",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 825,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1377,
+            "name": "The Devouring Void",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 826,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1378,
+            "name": "The Devouring Warden",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 827,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1379,
+            "name": "The Devouring Predator",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 828,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1380,
+            "name": "The Devouring Grovetender",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 829,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1381,
+            "name": "The Devouring Eclipse",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 830,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1382,
+            "name": "The Devouring Destroyer",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 831,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1383,
+            "name": "The Devouring Chronomancer",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 832,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1384,
+            "name": "The Devouring Dreamer",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 833,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1385,
+            "name": "The Devouring Sharpshooter",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 834,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1386,
+            "name": "The Devouring Stampede",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 835,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1387,
+            "name": "The Devouring Huntsman",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 836,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1388,
+            "name": "The Devouring Cryomancer",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 837,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1389,
+            "name": "The Devouring Pyromancer",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 838,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1390,
+            "name": "The Devouring Arcanist",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 839,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1391,
+            "name": "The Devouring Ox",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 840,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1392,
+            "name": "The Devouring Tiger",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 841,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1393,
+            "name": "The Devouring Crane",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 842,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1394,
+            "name": "The Devouring Bastion",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 843,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1395,
+            "name": "The Devouring Crusader",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 844,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1396,
+            "name": "The Devouring Radiance",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 845,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1397,
+            "name": "The Devouring Light",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 846,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1398,
+            "name": "The Devouring Twilight",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 847,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1399,
+            "name": "The Devouring Darkness",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 848,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1400,
+            "name": "The Devouring Shadowblade",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 849,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1401,
+            "name": "The Devouring Assassin",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 850,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1402,
+            "name": "The Devouring Brigand",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 851,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1403,
+            "name": "The Devouring Tyrant",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 852,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1404,
+            "name": "The Devouring Hellfire",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 853,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1405,
+            "name": "The Devouring Defiler",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 854,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1406,
+            "name": "The Devouring Spiritwalker",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 855,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1407,
+            "name": "The Devouring Tempest",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 856,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1408,
+            "name": "The Devouring Elementalist",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 857,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1409,
+            "name": "The Devouring Bulwark",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 858,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1410,
+            "name": "The Devouring Executioner",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 859,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1411,
+            "name": "The Devouring Berserker",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 860,
+            "type": "title"
+          },
+          {
+            "icon": "inv_misc_questionmark",
+            "id": 1413,
+            "name": "The Devouring Huntress",
+            "new": true,
+            "notObtainable": true,
+            "titleId": 862,
+            "type": "title"
+          }
+        ],
+        "name": "Midnight Paragon"
+      },
+      {
+        "items": [
           {
             "icon": "achievement_character_orc_female",
             "id": 2056,
