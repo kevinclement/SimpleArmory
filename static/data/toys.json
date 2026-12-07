@@ -172,6 +172,23 @@
           }
         ],
         "name": "Midnight: Season 2"
+      },
+      {
+        "items": [
+          {
+            "ID": 1790,
+            "icon": "inv_bookmountdrust",
+            "itemId": 288899,
+            "name": "Hexed Tiny Tome"
+          },
+          {
+            "ID": 1793,
+            "icon": "inv_10_alchemy_alchemystone_color3",
+            "itemId": 288912,
+            "name": "Wood-Cursed Hearthstone"
+          }
+        ],
+        "name": "Talebound"
       }
     ]
   },
@@ -208,6 +225,13 @@
             "name": "Loa-Blessed Victory"
           },
           {
+            "ID": 1788,
+            "icon": "ui_prey",
+            "itemId": 288349,
+            "name": "Anguished Victory",
+            "new": true
+          },
+          {
             "ID": 1688,
             "icon": "inv_amanipangolinmount_amani",
             "itemId": 268717,
@@ -230,6 +254,13 @@
             "icon": "8032876",
             "itemId": 280419,
             "name": "Cursed Badge of the Soulcoilers"
+          },
+          {
+            "ID": 1796,
+            "icon": "inv_gauntlets_26",
+            "itemId": 291979,
+            "name": "Rocky's Secret Handshake",
+            "new": true
           }
         ],
         "name": "Achievement"
@@ -317,6 +348,13 @@
             "icon": "trade_archaeology_whitehydrafigurine",
             "itemId": 276925,
             "name": "Idol of Ula'tek"
+          },
+          {
+            "ID": 1787,
+            "icon": "inv_radientazeritematrix",
+            "itemId": 288332,
+            "name": "Resonant Azerite Matrix",
+            "new": true
           }
         ],
         "name": "Renown"
@@ -476,6 +514,34 @@
             "icon": "inv_121_professions_fishing_starfish_purple",
             "itemId": 274817,
             "name": "Gold Starfish"
+          },
+          {
+            "ID": 1791,
+            "icon": "inv_misc_trinket6oih_orb1",
+            "itemId": 289218,
+            "name": "Hacked Titan Scanner",
+            "new": true
+          },
+          {
+            "ID": 1789,
+            "icon": "inv_anguish_nova",
+            "itemId": 288359,
+            "name": "Delver's Harrowing Portal",
+            "new": true
+          },
+          {
+            "ID": 1795,
+            "icon": "ui_prey",
+            "itemId": 289563,
+            "name": "Astalor's Personal Crystal",
+            "new": true
+          },
+          {
+            "ID": 1794,
+            "icon": "inv_cape_special_soloshufflemidnight_d_03",
+            "itemId": 285878,
+            "name": "Twilight Legend's Pennant",
+            "new": true
           }
         ],
         "name": "Vendor"
@@ -547,6 +613,20 @@
             "icon": "inv_knife_1h_outdooramaniloa_c_01",
             "itemId": 277954,
             "name": "Jaktu's Cursed Blade"
+          },
+          {
+            "ID": 1783,
+            "icon": "inv_1205_voidforge_sovereignvoidcores_midnight",
+            "itemId": 286718,
+            "name": "Peculiar Pocket Portal",
+            "new": true
+          },
+          {
+            "ID": 1784,
+            "icon": "inv_glowing-azerite-geode",
+            "itemId": 286763,
+            "name": "Reusable Azerite Geode",
+            "new": true
           }
         ],
         "name": "Treasure"
@@ -629,6 +709,13 @@
             "name": "Lightgraft",
             "notObtainable": true,
             "notReleased": true
+          },
+          {
+            "ID": 1786,
+            "icon": "inv_radientazeritefragment",
+            "itemId": 288298,
+            "name": "Azerite Embracer",
+            "new": true
           }
         ],
         "name": "Unknown"
@@ -7758,17 +7845,17 @@
         "items": [
           {
             "ID": 1790,
+            "highlighted": true,
             "icon": "inv_bookmountdrust",
             "itemId": 288899,
-            "name": "Hexed Tiny Tome",
-            "new": true
+            "name": "Hexed Tiny Tome"
           },
           {
             "ID": 1793,
+            "highlighted": true,
             "icon": "inv_10_alchemy_alchemystone_color3",
             "itemId": 288912,
-            "name": "Wood-Cursed Hearthstone",
-            "new": true
+            "name": "Wood-Cursed Hearthstone"
           }
         ],
         "name": "Talebound"
@@ -8298,6 +8385,22 @@
             "icon": "inv_10_dungeonjewelry_tuskarr_trinket_1_color3",
             "itemId": 274730,
             "name": "Tuskarr Ice Fishing Tent",
+            "notObtainable": true,
+            "notReleased": true
+          },
+          {
+            "ID": 1777,
+            "icon": "inv_pet_naaru_yellow",
+            "itemId": 286474,
+            "name": "Shan Hai Hearthstone",
+            "notObtainable": true,
+            "notReleased": true
+          },
+          {
+            "ID": 1778,
+            "icon": "inv_scroll_05",
+            "itemId": 286475,
+            "name": "Shan Hai Scroll",
             "notObtainable": true,
             "notReleased": true
           }
