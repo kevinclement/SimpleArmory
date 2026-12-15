@@ -155,6 +155,18 @@
         "name": "Twitch Drops"
       },
       {
+        "info": "This decor piece is available for a limited time by opening your personal Blizzard Timewalking",
+        "items": [
+          {
+            "ID": 16036,
+            "icon": "7517900",
+            "itemId": "264689",
+            "name": "Cuddly Sapphire Grrgle"
+          }
+        ],
+        "name": "Blizzard Timewalking"
+      },
+      {
         "items": [
           {
             "ID": 25133,
@@ -11025,8 +11037,7 @@
             "ID": 31617,
             "icon": "8500907",
             "itemId": "288769",
-            "name": "Greatfeather Pepe",
-            "new": true
+            "name": "Greatfeather Pepe"
           }
         ],
         "name": "Winter Veil"
@@ -16072,6 +16083,18 @@
           }
         ],
         "name": "Twitch Drops"
+      },
+      {
+        "items": [
+          {
+            "ID": 16036,
+            "highlighted": true,
+            "icon": "7517900",
+            "itemId": "264689",
+            "name": "Cuddly Sapphire Grrgle"
+          }
+        ],
+        "name": "Blizzard Timewalking"
       }
     ]
   },
@@ -17274,14 +17297,6 @@
             "icon": "7517896",
             "itemId": "264688",
             "name": "Cuddly Tangerine Grrgle",
-            "notObtainable": true,
-            "notReleased": true
-          },
-          {
-            "ID": 16036,
-            "icon": "7517900",
-            "itemId": "264689",
-            "name": "Cuddly Sapphire Grrgle",
             "notObtainable": true,
             "notReleased": true
           },

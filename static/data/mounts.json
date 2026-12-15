@@ -241,6 +241,26 @@
         "name": "Vendor"
       },
       {
+        "info": "These mounts are currently available in a limited time bundle and are unlikely to be available again \n\n Ending: January 5th 2027",
+        "items": [
+          {
+            "ID": 1288,
+            "icon": "inv_camelmount2",
+            "itemId": 173297,
+            "name": "Explorer's Dunetrekker",
+            "spellid": 307263
+          },
+          {
+            "ID": 1287,
+            "icon": "inv_explorergyrocopter",
+            "itemId": 173299,
+            "name": "Explorer's Jungle Hopper",
+            "spellid": 307256
+          }
+        ],
+        "name": "Blizzard Store"
+      },
+      {
         "items": [
           {
             "ID": 3000,
@@ -350,6 +370,14 @@
             "spellid": 1300777
           },
           {
+            "ID": 3211,
+            "icon": "inv_shalebatmount_red",
+            "itemId": 291498,
+            "name": "Bloodgem Hunter",
+            "new": true,
+            "spellid": 1332376
+          },
+          {
             "ID": 2912,
             "icon": "inv_resinrhinomount_pink",
             "itemId": 263579,
@@ -455,11 +483,19 @@
           },
           {
             "ID": 3045,
-            "icon": null,
+            "icon": "inv_azeritepegasusmount",
             "itemId": 276422,
             "name": "Soulfire Pegasus",
             "new": true,
             "spellid": 1299648
+          },
+          {
+            "ID": 3047,
+            "icon": "inv_flyingglasselemental_teal",
+            "itemId": 276461,
+            "name": "Radiant Woundshard",
+            "new": true,
+            "spellid": 1299727
           }
         ],
         "name": "Raid Drop"
@@ -1176,14 +1212,6 @@
             "notObtainable": true,
             "notReleased": true,
             "spellid": 1261369
-          },
-          {
-            "ID": 3047,
-            "icon": "inv_flyingglasselemental_teal",
-            "itemId": 276461,
-            "name": "Radiant Woundshard",
-            "new": true,
-            "spellid": 1299727
           }
         ],
         "name": "Unknown"
@@ -10228,7 +10256,6 @@
             "icon": "8475796",
             "itemId": 287092,
             "name": "Winterrrgl's Pine-Powered Candy Cane Contraption",
-            "new": true,
             "spellid": 1321944
           }
         ],
@@ -13290,18 +13317,18 @@
           },
           {
             "ID": 1288,
+            "highlighted": true,
             "icon": "inv_camelmount2",
             "itemId": 173297,
             "name": "Explorer's Dunetrekker",
-            "notObtainable": true,
             "spellid": 307263
           },
           {
             "ID": 1287,
+            "highlighted": true,
             "icon": "inv_explorergyrocopter",
             "itemId": 173299,
             "name": "Explorer's Jungle Hopper",
-            "notObtainable": true,
             "spellid": 307256
           },
           {
@@ -14348,16 +14375,6 @@
             "notObtainable": true,
             "notReleased": true,
             "spellid": 1310212
-          },
-          {
-            "ID": 3151,
-            "icon": "8145405",
-            "itemId": 285296,
-            "name": "Qi Yang, the Gallant Guide",
-            "new": true,
-            "notObtainable": true,
-            "notReleased": true,
-            "spellid": 1318030
           }
         ],
         "name": "Unknown"
