@@ -241,6 +241,26 @@
         "name": "Vendor"
       },
       {
+        "info": "These mounts are currently available in a limited time bundle and are unlikely to be available again \n\n Ending: January 5th 2027",
+        "items": [
+          {
+            "ID": 1288,
+            "icon": "inv_camelmount2",
+            "itemId": 173297,
+            "name": "Explorer's Dunetrekker",
+            "spellid": 307263
+          },
+          {
+            "ID": 1287,
+            "icon": "inv_explorergyrocopter",
+            "itemId": 173299,
+            "name": "Explorer's Jungle Hopper",
+            "spellid": 307256
+          }
+        ],
+        "name": "Blizzard Store"
+      },
+      {
         "items": [
           {
             "ID": 3000,
@@ -13297,18 +13317,18 @@
           },
           {
             "ID": 1288,
+            "highlighted": true,
             "icon": "inv_camelmount2",
             "itemId": 173297,
             "name": "Explorer's Dunetrekker",
-            "notObtainable": true,
             "spellid": 307263
           },
           {
             "ID": 1287,
+            "highlighted": true,
             "icon": "inv_explorergyrocopter",
             "itemId": 173299,
             "name": "Explorer's Jungle Hopper",
-            "notObtainable": true,
             "spellid": 307256
           },
           {
