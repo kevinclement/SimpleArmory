@@ -287,7 +287,7 @@
         "name": "Blizzard Gear Store"
       },
       {
-        "info": "These pets are currently available in a limited time bundle and are unlikely to be available again \n\n Ending: January 5th 2027",
+        "info": "These pets are currently available for a limited time on the Blizzard Store \n\n Ending: January 5th 2027",
         "items": [
           {
             "ID": 231,
@@ -304,6 +304,22 @@
             "itemId": 173296,
             "name": "Rikki",
             "spellid": 307264
+          },
+          {
+            "ID": 311,
+            "creatureId": 53283,
+            "icon": "inv_pet_wingedlion",
+            "itemId": 72068,
+            "name": "Guardian Cub",
+            "spellid": 98736
+          },
+          {
+            "ID": 1691,
+            "creatureId": 95841,
+            "icon": "inv_felstalker_pet",
+            "itemId": 128426,
+            "name": "Nibbles",
+            "spellid": 190020
           }
         ],
         "name": "Blizzard Store"
@@ -13114,6 +13130,7 @@
           {
             "ID": 311,
             "creatureId": 53283,
+            "highlighted": true,
             "icon": "inv_pet_wingedlion",
             "itemId": 72068,
             "name": "Guardian Cub",
@@ -13774,10 +13791,10 @@
           {
             "ID": 1691,
             "creatureId": 95841,
+            "highlighted": true,
             "icon": "inv_felstalker_pet",
             "itemId": 128426,
             "name": "Nibbles",
-            "resale": true,
             "spellid": 190020
           },
           {
