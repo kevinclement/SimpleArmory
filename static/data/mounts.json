@@ -241,7 +241,7 @@
         "name": "Vendor"
       },
       {
-        "info": "These mounts are currently available in a limited time bundle and are unlikely to be available again \n\n Ending: January 5th 2027",
+        "info": "These mounts are currently available for a limited time on the Blizzard Store \n\n Ending: January 5th 2027",
         "items": [
           {
             "ID": 1288,
@@ -256,6 +256,55 @@
             "itemId": 173299,
             "name": "Explorer's Jungle Hopper",
             "spellid": 307256
+          },
+          {
+            "ID": 421,
+            "icon": "inv_mount_wingedlion",
+            "itemId": 69846,
+            "name": "Winged Guardian",
+            "spellid": 98727
+          },
+          {
+            "ID": 594,
+            "icon": "ability_mount_ravager2mount",
+            "itemId": 112327,
+            "name": "Grinning Reaver",
+            "spellid": 163025
+          },
+          {
+            "ID": 593,
+            "icon": "ability_mount_clockworkhorse",
+            "itemId": 112326,
+            "name": "Warforged Nightmare",
+            "spellid": 163024
+          },
+          {
+            "ID": 1312,
+            "icon": "inv_murlocmount",
+            "itemId": 258423,
+            "name": "Gargantuan Grrloc",
+            "spellid": 315132
+          },
+          {
+            "ID": 1662,
+            "icon": "inv_beetleprimalmount",
+            "itemId": 258477,
+            "name": "Telix the Stormhorn",
+            "spellid": 381529
+          },
+          {
+            "ID": 1797,
+            "icon": "inv_murlocmount_purple",
+            "itemId": 258425,
+            "name": "Ginormous Grrloc",
+            "spellid": 419567
+          },
+          {
+            "ID": 1699,
+            "icon": "inv_magicalowlbearmount",
+            "itemId": 203727,
+            "name": "Gleaming Moonbeast",
+            "spellid": 400976
           }
         ],
         "name": "Blizzard Store"
@@ -10690,6 +10739,7 @@
           },
           {
             "ID": 593,
+            "highlighted": true,
             "icon": "ability_mount_clockworkhorse",
             "itemId": 112326,
             "name": "Warforged Nightmare",
@@ -12434,10 +12484,10 @@
         "items": [
           {
             "ID": 421,
+            "highlighted": true,
             "icon": "inv_mount_wingedlion",
             "itemId": 69846,
             "name": "Winged Guardian",
-            "notObtainable": true,
             "spellid": 98727
           },
           {
@@ -12487,10 +12537,10 @@
           },
           {
             "ID": 594,
+            "highlighted": true,
             "icon": "ability_mount_ravager2mount",
             "itemId": 112327,
             "name": "Grinning Reaver",
-            "resale": true,
             "spellid": 163025
           },
           {
@@ -13485,34 +13535,34 @@
         "items": [
           {
             "ID": 1312,
+            "highlighted": true,
             "icon": "inv_murlocmount",
             "itemId": 258423,
             "name": "Gargantuan Grrloc",
-            "notObtainable": true,
             "spellid": 315132
           },
           {
             "ID": 1662,
+            "highlighted": true,
             "icon": "inv_beetleprimalmount",
             "itemId": 258477,
             "name": "Telix the Stormhorn",
-            "notObtainable": true,
             "spellid": 381529
           },
           {
             "ID": 1797,
+            "highlighted": true,
             "icon": "inv_murlocmount_purple",
             "itemId": 258425,
             "name": "Ginormous Grrloc",
-            "notObtainable": true,
             "spellid": 419567
           },
           {
             "ID": 1699,
+            "highlighted": true,
             "icon": "inv_magicalowlbearmount",
             "itemId": 203727,
             "name": "Gleaming Moonbeast",
-            "notObtainable": true,
             "spellid": 400976
           },
           {
