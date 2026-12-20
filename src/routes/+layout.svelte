@@ -75,6 +75,7 @@
 		$preferences.hideDupes = localStorage.getItem('hideDupes') ?? "false";
 		$preferences.hideTooltips = localStorage.getItem("hideTooltips") ?? "false";
 		$preferences.hideUncompletableReputation = localStorage.getItem("hideUncompletableReputation") ?? "false";
+		$preferences.showSubCounters = localStorage.getItem("showSubCounters") ?? "false";
 
 		$preferences.savedCharacters = localStorage.getItem('savedCharacters') ?? "[]";
 	})
