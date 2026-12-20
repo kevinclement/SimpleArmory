@@ -137,6 +137,16 @@
 		localStorage.setItem('hideUncompletableReputation', $preferences.hideUncompletableReputation);
 	}
 
+  let showSubCounters = $preferences.showSubCounters == "false" ? false : true;
+
+  const toggleShowSubCounters = (e) => {
+		e.preventDefault();
+		$preferences.showSubCounters = showSubCounters == true ? "true" : "false";
+
+    localStorage.setItem('showHiddenUpdated',Date.now());
+		localStorage.setItem('showSubCounters', $preferences.showSubCounters);
+	}
+
   function setLocale(e, wowhead_url) {
     e.preventDefault();
 
@@ -218,6 +228,13 @@
       <input type="checkbox" id="hideUncompletableReputation" bind:checked={hideUncompletableReputation} on:change={toggleHideUncompletableReputation}>
       <Tooltip text="This setting hides any non-maxed reputations that can no longer be progressed."> 
         <label for="hideUncompletableReputation">&nbsp<span class="info-underline">Hide Uncompletable Reputations</span></label>
+      </Tooltip>
+    </div>
+
+    <div>
+      <input type="checkbox" id="showSubCounters" bind:checked={showSubCounters} on:change={toggleShowSubCounters}>
+      <Tooltip text="This setting adds a separate completion counter for each subcategory on collectibles pages."> 
+        <label for="showSubCounters">&nbsp<span class="info-underline">Show SubCategory Counters</span></label>
       </Tooltip>
     </div>
 

@@ -115,6 +115,10 @@ export function getHideUncompletableReputationsSetting() {
     return(localStorage.getItem("hideUncompletableReputation"));
 }
 
+export function getShowSubCountersSetting() {
+    return(localStorage.getItem("showSubCounters"));
+}
+
 export function getShowHiddenUpdated() {
     return(localStorage.getItem("showHiddenUpdated"));
 }
