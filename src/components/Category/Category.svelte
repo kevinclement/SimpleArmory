@@ -60,7 +60,7 @@
       {:else}
         {subCategory.name}
       {/if}
-      {#if showSubCounters != "false"}
+      {#if showSubCounters == "true"}
         <small class="pbSmall grey">({`${subCategoryCounts[subCategory.name].completed}/${subCategoryCounts[subCategory.name].total}`})</small>
       {/if}
     </div>
