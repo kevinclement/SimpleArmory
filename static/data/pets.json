@@ -243,48 +243,18 @@
     "name": "Limited Time",
     "subcats": [
       {
-        "info": "These pets are currently available on the Trading Post and may return in future rotations. \n\n Ending: December 31st",
+        "info": "This pet is currently available on the Trading Post and may return in future rotations. \n\n Ending: January 31st",
         "items": [
           {
-            "ID": 4900,
-            "creatureId": 251822,
-            "icon": "inv_sealpet_body_winter",
-            "itemId": 252200,
-            "name": "Bundled-Up Bob",
-            "spellid": 1254213
-          },
-          {
-            "ID": 4629,
-            "creatureId": 198987,
-            "icon": "inv_babymurlo3frost",
-            "itemId": 229366,
-            "name": "Brrrgl",
-            "spellid": 464798
-          },
-          {
-            "ID": 4899,
-            "creatureId": 251821,
-            "icon": "inv_sealpet_body_winter",
-            "itemId": 252199,
-            "name": "Festive Eve",
-            "spellid": 1254212
+            "ID": 5186,
+            "creatureId": 276418,
+            "icon": "8415181",
+            "itemId": 286654,
+            "name": "Grump",
+            "spellid": 1320954
           }
         ],
-        "name": "Trading Post: December"
-      },
-      {
-        "info": "These pets are only available through purchasing physical merch on the Blizzard Gear Store for a limited time and will possibly not return again. \n\n End dates: \n Emerrrgl: Limited Supply",
-        "items": [
-          {
-            "ID": 4893,
-            "creatureId": 250776,
-            "icon": "inv_babymurloc3_emerald",
-            "itemId": 251038,
-            "name": "Emerrrgl",
-            "spellid": 1251934
-          }
-        ],
-        "name": "Blizzard Gear Store"
+        "name": "Trading Post: January"
       },
       {
         "info": "These pets are currently available for a limited time on the Blizzard Store \n\n Ending: January 5th 2027",
@@ -12538,7 +12508,6 @@
           {
             "ID": 4900,
             "creatureId": 251822,
-            "highlighted": true,
             "icon": "inv_sealpet_body_winter",
             "itemId": 252200,
             "name": "Bundled-Up Bob",
@@ -12563,11 +12532,19 @@
           {
             "ID": 4899,
             "creatureId": 251821,
-            "highlighted": true,
             "icon": "inv_sealpet_body_winter",
             "itemId": 252199,
             "name": "Festive Eve",
             "spellid": 1254212
+          },
+          {
+            "ID": 5186,
+            "creatureId": 276418,
+            "highlighted": true,
+            "icon": "8415181",
+            "itemId": 286654,
+            "name": "Grump",
+            "spellid": 1320954
           },
           {
             "ID": 3242,
@@ -12720,16 +12697,6 @@
             "spellid": 1320950
           },
           {
-            "ID": 5186,
-            "creatureId": 276418,
-            "icon": "8415181",
-            "itemId": 286654,
-            "name": "Grump",
-            "notObtainable": true,
-            "notReleased": true,
-            "spellid": 1320954
-          },
-          {
             "ID": 5187,
             "creatureId": 276419,
             "icon": "8415182",
@@ -12851,7 +12818,6 @@
           {
             "ID": 4629,
             "creatureId": 198987,
-            "highlighted": true,
             "icon": "inv_babymurlo3frost",
             "itemId": 229366,
             "name": "Brrrgl",
@@ -14285,7 +14251,6 @@
           {
             "ID": 4893,
             "creatureId": 250776,
-            "highlighted": true,
             "icon": "inv_babymurloc3_emerald",
             "itemId": 251038,
             "name": "Emerrrgl",
