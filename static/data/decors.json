@@ -143,19 +143,7 @@
     "name": "Limited Time",
     "subcats": [
       {
-        "info": "This decor piece is available through a limited time Twitch Drop. \n\n Ending: December 29th",
-        "items": [
-          {
-            "ID": 15072,
-            "icon": "7494620",
-            "itemId": "263241",
-            "name": "Cuddly Seafoam Grrgle"
-          }
-        ],
-        "name": "Twitch Drops"
-      },
-      {
-        "info": "This decor piece is available for a limited time by opening your personal Blizzard Timewalking",
+        "info": "This decor piece is available for a limited time by opening your personal Blizzard Timewalking \n\n Ending: January 6th",
         "items": [
           {
             "ID": 16036,
@@ -16072,10 +16060,10 @@
           },
           {
             "ID": 15072,
-            "highlighted": true,
             "icon": "7494620",
             "itemId": "263241",
-            "name": "Cuddly Seafoam Grrgle"
+            "name": "Cuddly Seafoam Grrgle",
+            "notObtainable": true
           }
         ],
         "name": "Twitch Drops"

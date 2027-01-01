@@ -158,24 +158,38 @@
     "name": "Limited Time",
     "subcats": [
       {
-        "info": "These mounts are currently available on the Trading Post and may return in future rotations. \n\n Ending: December 31st",
+        "info": "These mounts are currently available on the Trading Post and may return in future rotations. \n\n Ending: January 31st",
         "items": [
           {
-            "ID": 2645,
-            "icon": "inv_tuskarrmoosemount_blue",
-            "itemId": 248994,
-            "name": "Kalu'ak Crest-Horn",
-            "spellid": 1248309
+            "ID": 2823,
+            "icon": "inv_turtlemount2_red",
+            "itemId": 260409,
+            "name": "Savage Crimson Battle Turtle",
+            "spellid": 1266248
           },
           {
-            "ID": 2649,
-            "icon": "inv_tuskarrmoosemount_green",
-            "itemId": 250105,
-            "name": "Whaletested Crest-Horn",
-            "spellid": 1250285
+            "ID": 3176,
+            "icon": "ability_mount_fossilizedraptor",
+            "itemId": 288214,
+            "name": "Reanimated Skeletal Raptor",
+            "spellid": 1325226
+          },
+          {
+            "ID": 3163,
+            "icon": "8415318",
+            "itemId": 286634,
+            "name": "Rumbling Jungle Stegodon",
+            "spellid": 1320802
+          },
+          {
+            "ID": 3164,
+            "icon": "8415319",
+            "itemId": 286635,
+            "name": "Thundering Primal Stegodon",
+            "spellid": 1320803
           }
         ],
-        "name": "Trading Post: December"
+        "name": "Trading Post: January"
       },
       {
         "info": "These mounts will be available through a different or more difficult source in the future. \n\n Ending: Midnight, Patch 12.2",
@@ -11170,7 +11184,6 @@
           },
           {
             "ID": 2645,
-            "highlighted": true,
             "icon": "inv_tuskarrmoosemount_blue",
             "itemId": 248994,
             "name": "Kalu'ak Crest-Horn",
@@ -11185,6 +11198,7 @@
           },
           {
             "ID": 2823,
+            "highlighted": true,
             "icon": "inv_turtlemount2_red",
             "itemId": 260409,
             "name": "Savage Crimson Battle Turtle",
@@ -11325,11 +11339,34 @@
           },
           {
             "ID": 2649,
-            "highlighted": true,
             "icon": "inv_tuskarrmoosemount_green",
             "itemId": 250105,
             "name": "Whaletested Crest-Horn",
             "spellid": 1250285
+          },
+          {
+            "ID": 3176,
+            "highlighted": true,
+            "icon": "ability_mount_fossilizedraptor",
+            "itemId": 288214,
+            "name": "Reanimated Skeletal Raptor",
+            "spellid": 1325226
+          },
+          {
+            "ID": 3163,
+            "highlighted": true,
+            "icon": "8415318",
+            "itemId": 286634,
+            "name": "Rumbling Jungle Stegodon",
+            "spellid": 1320802
+          },
+          {
+            "ID": 3164,
+            "highlighted": true,
+            "icon": "8415319",
+            "itemId": 286635,
+            "name": "Thundering Primal Stegodon",
+            "spellid": 1320803
           },
           {
             "ID": 799,
@@ -11662,33 +11699,6 @@
             "notObtainable": true,
             "notReleased": true,
             "spellid": 1320801
-          },
-          {
-            "ID": 3163,
-            "icon": "8415318",
-            "itemId": 286634,
-            "name": "Rumbling Jungle Stegodon",
-            "notObtainable": true,
-            "notReleased": true,
-            "spellid": 1320802
-          },
-          {
-            "ID": 3164,
-            "icon": "8415319",
-            "itemId": 286635,
-            "name": "Thundering Primal Stegodon",
-            "notObtainable": true,
-            "notReleased": true,
-            "spellid": 1320803
-          },
-          {
-            "ID": 3176,
-            "icon": "ability_mount_fossilizedraptor",
-            "itemId": 288214,
-            "name": "Reanimated Skeletal Raptor",
-            "notObtainable": true,
-            "notReleased": true,
-            "spellid": 1325226
           },
           {
             "ID": 1447,
